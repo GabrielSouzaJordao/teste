@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Moraes Engenharia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/contato.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="logo-moraes">MORAES</span>
+                <span class="logo-engenharia">ENGENHARIA</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="quem_somos.html">Sobre Nós</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="servicos.html">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Portfólio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="contato.html">Contato</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-sm btn-custom ms-2" href="orcamento.html">Orçamento</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero-interna">
+            <h1 class="display-3 fw-bold">Entre em Contato</h1>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <h2 class="display-5 fw-bold text-uppercase text-warning text-center mb-5">
+                    Estamos Prontos para Ouvir Seu Projeto
+                </h2>
+
+                <div class="row justify-content-center">
+                    <div class="col-lg-10"> 
+                        <div class="row g-4">
+                            
+                            <div class="col-lg-6">
+                                <h3 class="text-white mb-4">Informações de Contato</h3>
+                                
+                                <div class="info-box mb-4">
+                                    <h5 class="text-warning"><i class="bi bi-geo-alt-fill me-2"></i> Nosso Escritório</h5>
+                                    <p>Rua Exemplo de Profissionalismo, 1234, Bairro Central - Cidade/UF - CEP: 01000-000</p>
+                                    <a href="#" target="_blank" class="text-warning text-decoration-none fw-bold">Ver no Mapa (Link Google Maps)</a>
+                                </div>
+                                
+                                <div class="info-box mb-4">
+                                    <h5 class="text-warning"><i class="bi bi-envelope-fill me-2"></i> E-mail Corporativo</h5>
+                                    <p class="mb-0">Para dúvidas e parcerias: **contato@moraeseng.com.br**</p>
+                                    <p class="mt-0">Para orçamentos: **orcamento@moraeseng.com.br**</p>
+                                </div>
+
+                                <div class="info-box mb-4">
+                                    <h5 class="text-warning"><i class="bi bi-telephone-fill me-2"></i> Telefone e WhatsApp</h5>
+                                    <p class="mb-0">Fixo: **(XX) 3333-4444**</p>
+                                    <p class="mt-0">Comercial (WhatsApp): **(XX) 99999-8888**</p>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-6">
+                                <div class="contact-form-wrapper p-4 p-md-5 rounded shadow-lg">
+                                    <h3 class="text-white mb-4">Envie Sua Mensagem</h3>
+                                    <form action="submit_contato.php" method="POST">
+                                        <div class="mb-3">
+                                            <label for="nome" class="form-label">Nome Completo</label>
+                                            <input type="text" class="form-control" id="nome" name="nome" required>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="email" class="form-label">E-mail</label>
+                                            <input type="email" class="form-control" id="email" name="email" required>
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="assunto" class="form-label">Assunto</label>
+                                            <select class="form-select" id="assunto" name="assunto" required>
+                                                <option selected disabled value="">Selecione o assunto...</option>
+                                                <option>Dúvidas Gerais</option>
+                                                <option>Parceria Comercial</option>
+                                                <option>Trabalhe Conosco</option>
+                                                <option>Outros</option>
+                                            </select>
+                                        </div>
+                                        <div class="mb-4"> 
+                                            <label for="mensagem" class="form-label">Mensagem</label>
+                                            <textarea class="form-control" id="mensagem" name="mensagem" rows="4" required></textarea>
+                                        </div>
+                                        <button type="submit" class="btn btn-lg btn-custom w-100">Enviar Mensagem</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="row mt-5 pt-3">
+                    <div class="col-12">
+                        <h3 class="text-center text-warning mb-4">Nossa Localização</h3>
+                        <div class="map-responsive">
+                            <iframe 
+                                src="https://maps.google.com/maps?q=Setor+Comercial+Sul,+Bras%C3%ADlia&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                                frameborder="0" 
+                                scrolling="no" 
+                                marginheight="0" 
+                                marginwidth="0"
+                                allowfullscreen 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <p class="text-center text-muted small mt-2">
+                            **Lembrete:** Substitua o `src` acima pelo código real de incorporação do Google Maps para o seu endereço.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center text-lg-start bg-dark text-muted">
+        <div class="container p-4">
+            <div class="row">
+                <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
+                    <h5 class="text-uppercase text-warning">Moraes Engenharia</h5>
+                    <p>
+                        Construindo o futuro com solidez e inovação. Sua parceira ideal para projetos de alto impacto.
+                    </p>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase text-warning">Links Rápidos</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="quem_somos.html" class="text-muted">Sobre Nós</a></li>
+                        <li><a href="servicos.html" class="text-muted">Serviços</a></li>
+                        <li><a href="portfolio.html" class="text-muted">Portfólio</a></li>
+                        <li><a href="contato.html" class="text-muted">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase text-warning">Fale Conosco</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i> Rua Exemplo, 123 - Cidade/UF</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i> contato@moraeseng.com.br</li>
+                        <li><i class="bi bi-telephone-fill me-2"></i> (XX) XXXX-XXXX</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+            © 2024 Moraes Engenharia. Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

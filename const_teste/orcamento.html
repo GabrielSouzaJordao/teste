@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicite um Orçamento | Moraes Engenharia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/orçamento.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="logo-moraes">MORAES</span>
+                <span class="logo-engenharia">ENGENHARIA</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="quem_somos.html">Sobre Nós</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="servicos.html">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Portfólio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contato.html">Contato</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-sm btn-custom active ms-2" aria-current="page" href="orcamento.html">Orçamento</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero-interna">
+            <h1 class="display-3 fw-bold">Solicite seu Orçamento</h1>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="orcamento-box">
+                            <h2 class="text-center text-warning fw-bold mb-4">Detalhes do Seu Projeto</h2>
+                            <p class="text-center lead mb-5">Preencha o formulário com o máximo de detalhes possível para que nossa equipe técnica possa elaborar uma proposta precisa.</p>
+                            
+                            <form action="submit_orcamento.php" method="POST">
+                                <h4 class="text-white mb-3"><i class="bi bi-person-lines-fill me-2"></i> Seus Dados</h4>
+                                <div class="row g-3 mb-4">
+                                    <div class="col-md-6">
+                                        <label for="nome_orc" class="form-label">Nome Completo / Empresa</label>
+                                        <input type="text" class="form-control" id="nome_orc" name="nome" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email_orc" class="form-label">E-mail para Contato</label>
+                                        <input type="email" class="form-control" id="email_orc" name="email" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="telefone_orc" class="form-label">Telefone (com DDD)</label>
+                                        <input type="tel" class="form-control" id="telefone_orc" name="telefone" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="cidade_orc" class="form-label">Cidade e Estado do Projeto</label>
+                                        <input type="text" class="form-control" id="cidade_orc" name="cidade" required>
+                                    </div>
+                                </div>
+                                
+                                <h4 class="text-white mb-3"><i class="bi bi-gear-wide-connected me-2"></i> Tipo de Serviço Requerido</h4>
+                                <div class="row g-3 mb-4">
+                                    <div class="col-md-12">
+                                        <label class="form-label">Qual o foco do seu projeto?</label>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="tipo_servico" id="construcao" value="Construção Nova" required>
+                                            <label class="form-check-label" for="construcao">
+                                                Construção Nova (Edificação, Infraestrutura)
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="tipo_servico" id="reforma" value="Reforma/Retrofit">
+                                            <label class="form-check-label" for="reforma">
+                                                Reforma e Retrofit de Estrutura Existente
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="tipo_servico" id="gerenciamento" value="Gerenciamento/Consultoria">
+                                            <label class="form-check-label" for="gerenciamento">
+                                                Gerenciamento de Obras/Consultoria Técnica
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="tipo_servico" id="outros_servico" value="Outros">
+                                            <label class="form-check-label" for="outros_servico">
+                                                Outros / Não tenho certeza
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4 class="text-white mb-3"><i class="bi bi-file-earmark-text-fill me-2"></i> Escopo Preliminar</h4>
+                                <div class="row g-3 mb-4">
+                                    <div class="col-md-6">
+                                        <label for="area" class="form-label">Área Estimada (m²)</label>
+                                        <input type="number" class="form-control" id="area" name="area" placeholder="Ex: 500" min="1" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="fase" class="form-label">Fase Atual do Projeto</label>
+                                        <select class="form-select" id="fase" name="fase" required>
+                                            <option selected disabled value="">Selecione a fase...</option>
+                                            <option>Ideia Inicial/Estudo de Viabilidade</option>
+                                            <option>Projeto Básico Concluído</option>
+                                            <option>Projeto Executivo Concluído</option>
+                                            <option>Obra em Andamento (necessita de nova gestão)</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="descricao" class="form-label">Descrição Breve do Projeto (O que você pretende construir?)</label>
+                                        <textarea class="form-control" id="descricao" name="descricao" rows="4" required placeholder="Ex: Construção de um galpão logístico de 5.000m² ou Reforma de fachada de prédio comercial..."></textarea>
+                                    </div>
+                                </div>
+                                
+                                <hr class="text-warning my-4">
+
+                                <div class="text-center">
+                                    <p class="mb-3">A Moraes Engenharia entrará em contato em até 48h.</p>
+                                    <button type="submit" class="btn btn-lg btn-custom w-50">ENVIAR SOLICITAÇÃO DE ORÇAMENTO</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center text-lg-start bg-dark text-muted">
+        <div class="container p-4">
+            <div class="row">
+                <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
+                    <h5 class="text-uppercase text-warning">Moraes Engenharia</h5>
+                    <p>
+                        Construindo o futuro com solidez e inovação. Sua parceira ideal para projetos de alto impacto.
+                    </p>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase text-warning">Links Rápidos</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="quem_somos.html" class="text-muted">Sobre Nós</a></li>
+                        <li><a href="servicos.html" class="text-muted">Serviços</a></li>
+                        <li><a href="portfolio.html" class="text-muted">Portfólio</a></li>
+                        <li><a href="contato.html" class="text-muted">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase text-warning">Fale Conosco</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li><i class="bi bi-geo-alt-fill me-2"></i> Rua Exemplo, 123 - Cidade/UF</li>
+                        <li><i class="bi bi-envelope-fill me-2"></i> contato@moraeseng.com.br</li>
+                        <li><i class="bi bi-telephone-fill me-2"></i> (XX) XXXX-XXXX</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+            © 2024 Moraes Engenharia. Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
